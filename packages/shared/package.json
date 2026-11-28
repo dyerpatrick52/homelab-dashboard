@@ -6,5 +6,8 @@
   "author": "Patrick Dyer",
   "license": "MIT",
   "type": "module",
-  "private": true
+  "private": true,
+    "scripts": {
+    "typecheck":"tsc --noEmit"
+  }
 }
