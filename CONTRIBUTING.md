@@ -1,16 +1,16 @@
-## This document covers convention of branches, commits, PRs, merging ##
+## This document covers convention of branches, commits, PRs, merging
 
 - Branches are named as follows
-    - \<TICKET-ID>/\<SHORT-DESC(optional)>
-    - Where TICKET-ID is HOMELABAPP-#, where # is any number >= 1
+  - \<TICKET-ID>/\<SHORT-DESC(optional)>
+  - Where TICKET-ID is HOMELABAPP-#, where # is any number >= 1
 - Commits contain short but meaningful messages, do NOT over write.
 - Commits and PR titles are prefaced with "HOMELABAPP-#: "
 - Pull Requests will include
-    - Title
-    - Description of changes
-    - Motivation of changes
-    - What testing has been done
-    - Link to ticket
+  - Title
+  - Description of changes
+  - Motivation of changes
+  - What testing has been done
+  - Link to ticket
 
 - Branches are only to be brought into main via PR merge, no pushing directly to main.
 - We will follow squash-only merging style

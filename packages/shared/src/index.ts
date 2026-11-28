@@ -1,1 +1,1 @@
-export * from "./healthcheck.js"
+export * from "./healthcheck.js";

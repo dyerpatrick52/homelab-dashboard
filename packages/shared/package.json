@@ -7,7 +7,7 @@
   "license": "MIT",
   "type": "module",
   "private": true,
-    "scripts": {
-    "typecheck":"tsc --noEmit"
+  "scripts": {
+    "typecheck": "tsc --noEmit"
   }
 }

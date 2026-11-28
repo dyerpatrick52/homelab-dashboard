@@ -1,5 +1,5 @@
 export interface Healthcheck {
-    status : Status,
-    uptimeSeconds : number
+  status: Status;
+  uptimeSeconds: number;
 }
-export type Status = "healthy" | "degraded" | "unhealthy"
+export type Status = "healthy" | "degraded" | "unhealthy";

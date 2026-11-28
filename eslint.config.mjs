@@ -5,26 +5,29 @@ import globals from "globals";
 import prettier from "eslint-config-prettier/flat";
 
 export default defineConfig(
-    globalIgnores(["**/dist/", "**/coverage/"]),
+  globalIgnores(["**/dist/", "**/coverage/"]),
 
-    eslint.configs.recommended,
+  eslint.configs.recommended,
 
-    tseslint.configs.recommendedTypeChecked,
+  tseslint.configs.recommendedTypeChecked,
 
-    {
+  {
     languageOptions: {
-        parserOptions: {
+      parserOptions: {
         projectService: true,
         tsconfigRootDir: import.meta.dirname,
-        },
+      },
     },
-    },
+  },
 
-    { files: ["apps/api/**"], languageOptions: { globals: globals.node } },
-    { files: ["apps/web/**"], languageOptions: { globals: globals.browser } },
-    { files: ["*.{js,mjs,cjs}"], languageOptions: { globals: globals.node } },
+  { files: ["apps/api/**"], languageOptions: { globals: globals.node } },
+  { files: ["apps/web/**"], languageOptions: { globals: globals.browser } },
+  { files: ["*.{js,mjs,cjs}"], languageOptions: { globals: globals.node } },
 
-    { files: ["**/*.{js,mjs,cjs}"], extends: [tseslint.configs.disableTypeChecked] },
+  {
+    files: ["**/*.{js,mjs,cjs}"],
+    extends: [tseslint.configs.disableTypeChecked],
+  },
 
-    prettier,
+  prettier,
 );
