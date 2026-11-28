@@ -1,0 +1,4 @@
+if ! grep -qE '^(HOMELABAPP-[0-9]+: |Merge |Revert |fixup! |squash! )' "$1"; then
+  echo "Commit message must start with 'HOMELABAPP-<n>: '" >&2
+  exit 1
+fi

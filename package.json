@@ -1,5 +1,5 @@
 {
-  "name":"@homelab",
+  "name": "@homelab",
   "packageManager": "pnpm@12.18.0",
   "engines": {
     "node": ">=26.13.1 <27.0.0"
@@ -7,8 +7,31 @@
   "scripts": {
     "test": "pnpm -r --if-present test",
     "dev": "pnpm -r --if-present --parallel dev",
-    "lint": "pnpm -r --if-present lint",
-    "build": "pnpm -r --if-present build"
+    "lint": "eslint .",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky"
   },
-  "private": true
+  "lint-staged": {
+    "*.{ts,tsx,js,mjs,cjs}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,yml,yaml,css,html}": "prettier --write"
+  },
+  "private": true,
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.14.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.2",
+    "prettier": "^3.10.1",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.73.0"
+  }
 }
